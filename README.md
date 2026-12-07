@@ -2,6 +2,10 @@
 
 # Laravel Go Page Visits
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-page-visits?style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-page-visits/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-page-visits/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-page-visits/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-go-page-visits?style=flat-square)](LICENSE.md)
+
 Privacy-aware page-view tracking for [Laravel for Go](https://go.laravel.com):
 
 - a web middleware stores each `GET` in the background (the response isn't delayed): device, browser, OS, geo, referer and its type, UTM tags, language, response time;
